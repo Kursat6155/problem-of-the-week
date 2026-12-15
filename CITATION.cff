@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this repository or its problem bank, please cite it as below."
+title: "problem-of-the-week"
+abstract: "One engineering micro-problem every week — energy, AI and mathematics — with hints, worked answers and machine-checked solutions."
+authors:
+  - family-names: "Deniz"
+    given-names: "Kürşat"
+version: 0.1.0
+date-released: 2026-12-15
+repository-code: "https://github.com/Kursat6155/problem-of-the-week"
+license: MIT
