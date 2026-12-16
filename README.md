@@ -11,6 +11,9 @@ One engineering micro-problem every week — energy, AI and mathematics — with
 *Illustrative chart generated from the 52-problem bank in `src/potw/data/problems.json` by
 `examples/pillar_chart.py`.*
 
+
+📄 **Project poster:** [PDF](docs/poster/poster.pdf) · [PNG](docs/poster/poster.png) — one-page summary of motivation, method, results and limitations.
+
 ## Why
 
 Short, self-contained engineering problems are a good way to keep numerical and
